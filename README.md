@@ -40,3 +40,4 @@ The dashboard analyzes employee attrition based on:
 
 ## Project Outcome
 An interactive Power BI dashboard was created to visualize employee attrition patterns and provide actionable recommendations for improving employee retention.
+<img width="1600" height="1040" alt="Employee_Attrition_Dashboard_Corrected (1)" src="https://github.com/user-attachments/assets/754a5062-1751-43e7-ad22-9248a9b1e650" />
